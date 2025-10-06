@@ -1,0 +1,10 @@
+﻿  MultiThreadsOMPMatrix.cpp
+E:\code\vs_proj\THI_PRV\THI_PRV_lab2\Header.h(56,39): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'MultiThreadsOMPMatrix.cpp')
+  
+E:\code\vs_proj\THI_PRV\THI_PRV_lab2\Header.h(57,39): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'MultiThreadsOMPMatrix.cpp')
+  
+  THI_PRV_lab2.vcxproj -> E:\code\vs_proj\THI_PRV\THI_PRV_lab2\x64\Debug\THI_PRV_lab2.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.
